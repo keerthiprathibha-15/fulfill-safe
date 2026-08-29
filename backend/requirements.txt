@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+pillow
+pytesseract
+python-dotenv
+razorpay
+openai
+sqlalchemy
+aiosqlite
